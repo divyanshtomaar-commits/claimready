@@ -1,0 +1,22 @@
+# Firebase Hosting cache
+.firebase/
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# OS & Editor artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Node dependencies (if added later)
+node_modules/
